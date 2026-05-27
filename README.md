@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GhostScan
 
 AI Powered Web Vulnerability Scanner
@@ -30,3 +31,6 @@ python3 main.py --url https://example.com
 - Security header analysis
 - Basic XSS detection
 - Basic SQL Injection detection
+=======
+# GhostScan
+>>>>>>> 251750004c9500536394efe0378013e89fa8121f
